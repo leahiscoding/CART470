@@ -12,6 +12,8 @@ Honestly, I'm very discouraged to do continue working on this project, but I'm p
 
 I was supposed to make the slide design, but as a lot of stuff happened this week, I wasn't able to implement the design until last minute as I was going through a few personal events for the past week. I'm glad how it turned out to be, but maybe next time I can incorporate more words and sentences directly to the slide. I use quite minimalistic approach when it comes to making slides, but next time I should consider accessibility and other teammates' preferences. My teammates were understanding of my situation, and I'm very grateful for that.
 
+### Work Assignment
+
 After Speaking to Gabriel, we split up the workload.
 
 Here's the assigned task for the upcoming weeks:
@@ -19,25 +21,50 @@ Here's the assigned task for the upcoming weeks:
 After speaking to Gabriel, we split up the work in this order
 
 Eamon:
-JSON form with playback (gabriel)
-FX (gabriel)
+- JSON form with playback (gabriel)
+- FX (gabriel)
 
-Issues with effects and parameters (ours) (low priority)
-Drift Effect in form (ours)
+- Issues with effects and parameters (ours) (low priority)
+- Drift Effect in form (ours)
 
 Jessica:
-Fetching audio files from other users git repos/google drive? (gabriel)
+- Fetching audio files from other users git repos/google drive? (gabriel)
 
 Vi:
-Add latency (ours)
-ping test (ours)
-Phone falling asleep (ours)
+- Add latency (ours)
+- ping test (ours)
+- Phone falling asleep (ours)
 
 Sabrina:
-Reactive playback UI (ours)
-JSON form improvemnt css and fix buttons (ours)
+- Reactive playback UI (ours)
+- JSON form improvemnt css and fix buttons (ours)
 
 Leah:
-Reactive UI (ours)
-Powerpoint styling/temp
+- Reactive UI (ours)
+- Powerpoint styling/temp
+
+### Presentation preparation
+
+As my work was to make a PowerPoint presentation, I asked people to add information to their Canva template. I felt really bad for my team because things were going quite rough for me this week. Fortunately, they were really understanding and split up my workload, so it was easier for me to organize everything in the right place. We mainly communicated through discord to talk about how to organize the powerpoint.  
+
+Below is how we split up the presentation section.
+
+
+<img width="1494" height="902" alt="image" src="https://github.com/user-attachments/assets/fafad3ad-5d44-4d26-a3b1-d622e4437cee" />
+
+18 min in total minimum 
+18min/7slides =2.5min per slide excluding demo time
+
+Victoria:Who is your client? 
+Eamon: Project Background / Context 
+Leah: Initial Research & slides 
+Sabrina: Project Development (how the work was split, figma, diagrams, github and discord, kanban communication)
+
+
+Eamon: Process Issues (lack of communication with client) 
+Jess: Where are we now?
+Jess: Where are we going? 
+
+Link to slides: https://canva.link/3mre57le3kxb0nr 
+
 
