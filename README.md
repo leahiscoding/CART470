@@ -10,6 +10,10 @@ Project journals and living learning contract for CART 470.
 - [Journal 4](journals/Journal-4.md)
 - [Journal 5](journals/Journal-5.md)
 - [Journal 6](journals/Journal-6.md)
+- [Journal 7](journals/Journal-7.md)
+- [Journal 8](journals/Journal-8.md)
+- [Journal 9](journals/Journal-9.md)
+- [Journal 10](journals/Journal-10.md)
 
 - [All journal entries](journals/)
 - [Living-learning-contract](living-learning-contract.md)
