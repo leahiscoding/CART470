@@ -11,3 +11,33 @@ After that meeting, my teammates and I talked about continuing our own version, 
 Honestly, I'm very discouraged to do continue working on this project, but I'm planning to implement the reactive UI with the team, and maybe potentially add some component's from Gabriel's work and integrate it in our project.
 
 I was supposed to make the slide design, but as a lot of stuff happened this week, I wasn't able to implement the design until last minute as I was going through a few personal events for the past week. I'm glad how it turned out to be, but maybe next time I can incorporate more words and sentences directly to the slide. I use quite minimalistic approach when it comes to making slides, but next time I should consider accessibility and other teammates' preferences. My teammates were understanding of my situation, and I'm very grateful for that.
+
+After Speaking to Gabriel, we split up the workload.
+
+Here's the assigned task for the upcoming weeks:
+
+After speaking to Gabriel, we split up the work in this order
+
+Eamon:
+JSON form with playback (gabriel)
+FX (gabriel)
+
+Issues with effects and parameters (ours) (low priority)
+Drift Effect in form (ours)
+
+Jessica:
+Fetching audio files from other users git repos/google drive? (gabriel)
+
+Vi:
+Add latency (ours)
+ping test (ours)
+Phone falling asleep (ours)
+
+Sabrina:
+Reactive playback UI (ours)
+JSON form improvemnt css and fix buttons (ours)
+
+Leah:
+Reactive UI (ours)
+Powerpoint styling/temp
+
