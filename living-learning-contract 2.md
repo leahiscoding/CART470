@@ -1,8 +1,17 @@
-# **CART470 – Distributed Listening**
+# **Living Learning Contract**
 
-## \< Leah Song, Jessica Chan, Sabrina Chan Fee, Eamon Foley, Victoria Hoang \>
+## **CART470 – Distributed Listening**
 
-**Project Focus**
+### \< Leah Song, Jessica Chan, Sabrina Chan Fee, Eamon Foley, Victoria Hoang>
+
+**Project Focus**  
+Build a distributed listening system using mobile phones and QR codes that can load a web app directly into an individual's phone browser.
+
+**Thesis/Project Outcome**  
+Host the project on a Compute Canada server that can play audio across groups of devices according to JSON instruction completed by students. The student should also be able to fork the github repo. The UI for “maestro view” should react dynamically to the audio.
+
+**Knowledge Base/Fields/Domains/Keywords**  
+Audiovisual installation, Web hosting, MaxAudio, JavaScript, Reactive UI/UX
 
 In collaboration with Professor Gabriel Vigliensoni, we are building an open-source distributed listening system for his CART 346 Digital Sound class that uses mobile phones as speaker nodes for spatialized sound installations. When they enter a room, participants scan a QR code to load a web app in their phone's browser, then place their phone on the ground or a table. Together, the phones act as a spatialized speaker system that can be set up in any room or layout without dedicated audio hardware.
 
